@@ -5,7 +5,7 @@
  * Replace placeholder values before deploying to Hostinger production.
  */
 
-define('SITE_URL', 'https://upskillscert.com');
+define('SITE_URL', rtrim(getenv('SITE_URL') ?: 'https://upskillscert.com', '/'));
 define('SITE_NAME', 'UpskillsCert');
 $host = strtolower((string) ($_SERVER['HTTP_HOST'] ?? ''));
 $isLocalHost = str_starts_with($host, '127.0.0.1')

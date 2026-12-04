@@ -2,8 +2,9 @@ Options -Indexes
 
 RewriteEngine On
 
-# Force HTTPS in production
+# Force HTTPS in production (proxy-safe for Render & Hostinger)
 RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Protect private PHP config, includes, partials, pages & helper form files
