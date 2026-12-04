@@ -1,0 +1,5 @@
+# Note: On staging (preview.upskillscert.com), change Allow to Disallow: /
+User-agent: *
+Allow: /
+
+Sitemap: https://upskillscert.com/sitemap.xml

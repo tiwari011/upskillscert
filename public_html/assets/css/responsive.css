@@ -1,0 +1,129 @@
+/* ═══════════════════════════════════════════════════════════
+   UPSKILLSCERT — RESPONSIVE & MOBILE PIXEL-PERFECTION
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .hero-inner, .why-grid, .pmp-hero-inner, .corp-inner,
+  .schedule-layout, .contact-layout, .page-hero-inner, .blog-content-layout {
+    grid-template-columns: 1fr;
+  }
+  .pmp-enroll-card, .blog-sidebar { position: static; }
+  .courses-grid-pro, .testi-grid, .pricing-grid, .blog-grid, .trainers-grid-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-topbar { display: none; }
+  .navbar { top: 0; }
+  .nav-inner { padding: 0 16px; height: 62px; }
+  .course-subnav { top: 62px; }
+  .course-subnav-inner { padding: 0 12px; gap: 2px; }
+  .course-subnav a { padding: 12px 13px; font-size: 13px; }
+  .course-anchor { scroll-margin-top: 112px; }
+  .nav-links, .nav-phone, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+
+  .section { padding: 48px 16px; }
+  .courses-section-wrap, .corp-section, .final-cta { padding: 48px 16px; }
+  .hero-home { padding: 36px 16px 0; }
+  .hero-wave { margin: 32px -16px -4px; width: calc(100% + 32px); height: 42px; }
+  .page-hero, .pmp-hero { padding: 36px 16px; }
+
+  .hero-wave { width: calc(100% + 32px); margin: 36px -16px -2px; }
+  .trust-bar { padding: 20px 16px; }
+  .trust-bar-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .trust-marquee-viewport { width: 100%; }
+  .trust-label {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+    border-bottom: 1.5px solid var(--gray-line);
+    padding-bottom: 8px;
+    width: 100%;
+  }
+  .trust-logos { gap: 16px 24px; }
+
+  .stats-strip { padding: 36px 16px; }
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .stat-num { font-size: 30px; }
+
+  .courses-grid-pro, .testi-grid, .pricing-grid, .blog-grid,
+  .benefits-grid, .learn-grid, .outcomes-grid, .trainers-grid, .trainers-grid-3, .form-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .journey-grid { grid-template-columns: 1fr; gap: 14px; }
+  .journey-grid::before { display: none; }
+  .journey-step {
+    display: flex;
+    align-items: flex-start;
+    text-align: left;
+    gap: 14px;
+    background: var(--white);
+    border: 1.5px solid var(--gray-line);
+    padding: 16px;
+    border-radius: var(--radius);
+  }
+  .journey-num { width: 46px; height: 46px; font-size: 17px; margin: 0; flex-shrink: 0; }
+
+  .course-filter-row, .sub-filter-row, .tz-filter, .format-filter {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .c-chip, .c-subchip, .tz-btn, .format-btn { white-space: nowrap; flex-shrink: 0; }
+
+  .sched-card { flex-direction: column; align-items: flex-start; gap: 14px; padding: 16px; }
+  .sched-actions {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid #edf0f7;
+    padding-top: 12px;
+  }
+
+  .instructor-card { flex-direction: column; align-items: center; text-align: center; }
+  .inst-badges { justify-content: center; }
+
+  .overview-bar { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .pricing-card.featured { margin-top: 10px; }
+  .curriculum-explorer { display: none; }
+  .curriculum-mobile-accordion { display: flex; }
+
+  /* Prevent iOS auto-zoom on input focus */
+  .form-control, .form-select, .form-control-light, .form-select-light {
+    font-size: 16px;
+  }
+
+  .contact-card-body a, .contact-card-body p { word-break: break-word; }
+
+  .blog-post-hero { padding: 26px 16px 12px; }
+  .blog-header-illus { display: none; }
+  .blog-meta-bar { gap: 8px 10px; font-size: 12.5px; }
+  .blog-toc-card { padding: 18px 16px; }
+
+  .footer-top { grid-template-columns: 1fr; gap: 28px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .footer-bottom-links { justify-content: center; }
+  .cta-btn-row { flex-direction: column; width: 100%; }
+  .cta-btn-row a, .cta-btn-row button { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .nav-logo-img { height: 38px; }
+  .logo-tagline { display: none; }
+  .logo-wordmark { font-size: 18px; }
+  .logo-mark { width: 36px; height: 36px; }
+  .sec-title { font-size: 22px; }
+  .hero-actions { flex-direction: column; }
+  .btn-orange, .btn-ghost { width: 100%; justify-content: center; }
+  .hero-trust { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .other-courses { grid-template-columns: 1fr; }
+  .card-header-band { height: 106px; padding: 0 16px; }
+  .card-header-cert { font-size: 16px; }
+  .module-lessons { display: none; }
+}

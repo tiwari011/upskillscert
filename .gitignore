@@ -1,0 +1,6 @@
+public_html/config/config.secrets.php
+public_html/config/cache/*.json
+sanity-studio/node_modules/
+sanity-studio/dist/
+.env
+.DS_Store
