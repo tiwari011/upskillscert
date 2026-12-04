@@ -98,8 +98,15 @@
     });
   });
 
-  // Apply initial 2-row cap on page load
-  applyCourseFilters();
+  // Apply initial 2-row cap on page load (or ?category= filter from mobile/nav links)
+  const urlCat = new URLSearchParams(window.location.search).get('category');
+  const initialCatBtn = urlCat ? document.querySelector(`[data-course-filter="${CSS.escape(urlCat)}"]`) : null;
+  if (initialCatBtn) {
+    initialCatBtn.click();
+    initialCatBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  } else {
+    applyCourseFilters();
+  }
 
   // Schedule filters
   let activeTz = 'all';

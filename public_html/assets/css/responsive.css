@@ -94,6 +94,22 @@
   .curriculum-explorer { display: none; }
   .curriculum-mobile-accordion { display: flex; }
 
+  /* Single-row horizontal swipeable course filters on mobile */
+  .course-filter-row, .sub-filter-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 6px;
+  }
+  .course-filter-row::-webkit-scrollbar, .sub-filter-row::-webkit-scrollbar {
+    display: none;
+  }
+  .c-chip, .c-subchip {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
   /* Prevent iOS auto-zoom on input focus */
   .form-control, .form-select, .form-control-light, .form-select-light {
     font-size: 16px;
